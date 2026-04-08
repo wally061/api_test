@@ -1,0 +1,14 @@
+- module: 治理委员会
+  test_name: 委员记录查询-查询全部
+  skip:
+  id: 2
+  method: GET
+  url: /admin/group/committee/member/page
+  request_data:
+    orderByParams[0].order: DESC
+    orderByParams[0].orderField: create_chain_time
+  replace :
+  extract_data:
+  expect :
+    message : TERM_NOT_FINISHED_EXIST
+  platform :

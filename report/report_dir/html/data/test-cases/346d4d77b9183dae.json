@@ -1,0 +1,134 @@
+{
+  "uid" : "346d4d77b9183dae",
+  "name" : "待审核活动查询",
+  "fullName" : "TestCases.test_administrator_query.TestAdministratorQuery#test_administrator_query",
+  "historyId" : "378fcff2ceca8b5e1c2c511915891878",
+  "time" : {
+    "start" : 1758792517417,
+    "stop" : 1758792517440,
+    "duration" : 23
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ {
+    "name" : "logins_token",
+    "time" : {
+      "start" : 1758792517391,
+      "stop" : 1758792517415,
+      "duration" : 24
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0
+  }, {
+    "name" : "_session_faker",
+    "time" : {
+      "start" : 1758792517325,
+      "stop" : 1758792517390,
+      "duration" : 65
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0
+  } ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ {
+      "uid" : "2ffe593c90e77da3",
+      "name" : "stderr",
+      "source" : "2ffe593c90e77da3.txt",
+      "type" : "text/plain",
+      "size" : 8094
+    } ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : true,
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 1
+  },
+  "afterStages" : [ {
+    "name" : "logins_token::0",
+    "time" : {
+      "start" : 1758792517460,
+      "stop" : 1758792517461,
+      "duration" : 1
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0
+  } ],
+  "labels" : [ {
+    "name" : "story",
+    "value" : "活动管理"
+  }, {
+    "name" : "tag",
+    "value" : "@pytest.mark.usefixtures('logins_token')"
+  }, {
+    "name" : "parentSuite",
+    "value" : "TestCases"
+  }, {
+    "name" : "suite",
+    "value" : "test_administrator_query"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestAdministratorQuery"
+  }, {
+    "name" : "host",
+    "value" : "DESKTOP-QB4NUCV"
+  }, {
+    "name" : "thread",
+    "value" : "10260-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "TestCases.test_administrator_query"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "datas",
+    "value" : "{'module': '活动管理', 'skip': None, 'test_name': '待审核活动查询', 'id': 1, 'method': 'POST', 'url': '/admin/group/committee/election/term/open', 'request_data': {'ans': 0.01, 'enrollEndTime': '2025-09-22T09:00:00Z', 'enrollStartTime': '2025-09-22T08:00:00Z', 'groupOrganizationRoles': ['GUEST', 'STAND_USER'], 'invitationQuantity': 0, 'starLevel': 0, 'voteEndTime': '2025-09-22T10:00:00Z', 'voteStartTime': '2025-09-22T09:00:00Z', 'voteAddress': 'gea1f8xqt9ylg0s3y2m88jpd8qvrd9zwtju3cny3qn', 'wave': 22, 'year': 2025}, 'extract_data': None}"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ {
+      "uid" : "e03fd757434d95f9",
+      "status" : "passed",
+      "time" : {
+        "start" : 1758792378613,
+        "stop" : 1758792378633,
+        "duration" : 20
+      }
+    } ],
+    "categories" : [ ],
+    "tags" : [ "@pytest.mark.usefixtures('logins_token')" ]
+  },
+  "source" : "346d4d77b9183dae.json",
+  "parameterValues" : [ "{'module': '活动管理', 'skip': None, 'test_name': '待审核活动查询', 'id': 1, 'method': 'POST', 'url': '/admin/group/committee/election/term/open', 'request_data': {'ans': 0.01, 'enrollEndTime': '2025-09-22T09:00:00Z', 'enrollStartTime': '2025-09-22T08:00:00Z', 'groupOrganizationRoles': ['GUEST', 'STAND_USER'], 'invitationQuantity': 0, 'starLevel': 0, 'voteEndTime': '2025-09-22T10:00:00Z', 'voteStartTime': '2025-09-22T09:00:00Z', 'voteAddress': 'gea1f8xqt9ylg0s3y2m88jpd8qvrd9zwtju3cny3qn', 'wave': 22, 'year': 2025}, 'extract_data': None}" ]
+}

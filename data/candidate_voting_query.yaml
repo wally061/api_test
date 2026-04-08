@@ -1,0 +1,14 @@
+- module: 治理委员会
+  test_name: 候选人投票查询-查询全部候选人投票
+  skip:
+  id: 2
+  method: GET
+  url: /admin/group/committee/election/vote/page
+  request_data:
+    orderByParams[0].order: DESC
+    orderByParams[0].orderField: create_chain_time
+  replace :
+  extract_data:
+  expect :
+    message : TERM_NOT_FINISHED_EXIST
+  platform :

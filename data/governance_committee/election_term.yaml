@@ -1,0 +1,13 @@
+- module: 治理委员会
+  test_name: 届次信息
+  skip: Ture
+  id: 3
+  method: GET
+  url: /group/committee/election/term
+  request_data:
+    id : '#id#'
+  replace : id
+  extract_data:
+  expect :
+    message : OK
+  platform : APP

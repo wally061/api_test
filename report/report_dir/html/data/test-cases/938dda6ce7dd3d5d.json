@@ -1,0 +1,124 @@
+{
+  "uid" : "938dda6ce7dd3d5d",
+  "name" : "谷歌登录",
+  "fullName" : "TestCases.test_administrator_query.TestAdministratorQuery#test_administrator_query",
+  "historyId" : "be41ada614985886bcef56b4a5b86ada",
+  "time" : {
+    "start" : 1758792378636,
+    "stop" : 1758792378650,
+    "duration" : 14
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ {
+    "name" : "_session_faker",
+    "time" : {
+      "start" : 1758792378514,
+      "stop" : 1758792378583,
+      "duration" : 69
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0
+  }, {
+    "name" : "logins_token",
+    "time" : {
+      "start" : 1758792378583,
+      "stop" : 1758792378612,
+      "duration" : 29
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0
+  } ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ {
+      "uid" : "906509a340ba48e6",
+      "name" : "stderr",
+      "source" : "906509a340ba48e6.txt",
+      "type" : "text/plain",
+      "size" : 1336
+    } ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : true,
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 1
+  },
+  "afterStages" : [ {
+    "name" : "logins_token::0",
+    "time" : {
+      "start" : 1758792378651,
+      "stop" : 1758792378651,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0
+  } ],
+  "labels" : [ {
+    "name" : "story",
+    "value" : "2"
+  }, {
+    "name" : "tag",
+    "value" : "@pytest.mark.usefixtures('logins_token')"
+  }, {
+    "name" : "parentSuite",
+    "value" : "TestCases"
+  }, {
+    "name" : "suite",
+    "value" : "test_administrator_query"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestAdministratorQuery"
+  }, {
+    "name" : "host",
+    "value" : "DESKTOP-QB4NUCV"
+  }, {
+    "name" : "thread",
+    "value" : "11540-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "TestCases.test_administrator_query"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "datas",
+    "value" : "{'module': 2, 'skip': None, 'id': 2, 'test_name': '谷歌登录', 'method': 'post', 'url': '/admin/sys/platform/announcement/updateStatus', 'request_data': {'ids': ['#ids#'], 'status': True}, 'replace': 'id', 'extract_data': None}"
+  } ],
+  "links" : [ ],
+  "hidden" : true,
+  "retry" : true,
+  "extra" : {
+    "categories" : [ ],
+    "tags" : [ "@pytest.mark.usefixtures('logins_token')" ]
+  },
+  "source" : "938dda6ce7dd3d5d.json",
+  "parameterValues" : [ "{'module': 2, 'skip': None, 'id': 2, 'test_name': '谷歌登录', 'method': 'post', 'url': '/admin/sys/platform/announcement/updateStatus', 'request_data': {'ids': ['#ids#'], 'status': True}, 'replace': 'id', 'extract_data': None}" ]
+}

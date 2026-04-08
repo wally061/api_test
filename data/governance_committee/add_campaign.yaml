@@ -1,0 +1,24 @@
+- module: 治理委员会
+  test_name: 添加竞选-添加成功
+  skip:
+  id: 1
+  method: POST
+  url: /admin/group/committee/election/term/open
+  request_data:
+    ans: 0.01
+    enrollEndTime: "2026-01-08T09:00:00Z"
+    enrollStartTime: "2026-01-07T17:00:00Z"
+    groupOrganizationRoles: ["GUEST","MEMBER"]
+    invitationQuantity: 0
+    starLevel: 0
+    voteEndTime: "2026-01-10T10:00:00Z"
+    voteStartTime: "2026-01-09T09:00:00Z"
+    region : AND
+    voteAddress: gea1zhkajg6ps8lnc0lv422fyvsjvqkg4tvykjcu9q
+    wave: 01
+    year: 2026
+  replace :
+  extract_data:
+  expect :
+    message : 'OK'
+  platform : admin

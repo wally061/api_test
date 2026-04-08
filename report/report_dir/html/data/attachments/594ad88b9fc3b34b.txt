@@ -1,0 +1,6 @@
+[32m[2025-09-25 17:28:37,443] [INFO] [handle_datas.py-42 line] ：正则表达式替换完成之后的请求数据：
+{'ids': ['#ids#'], 'status': True}[0m
+[32m[2025-09-25 17:28:37,443] [INFO] [handle_request.py-13 line] ：请求的URL:http://dev-gea-gateway.xd.local/admin/sys/platform/announcement/updateStatus[0m
+[32m[2025-09-25 17:28:37,443] [INFO] [handle_request.py-15 line] ：请求数据:{'ids': ['#ids#'], 'status': True}[0m
+[32m[2025-09-25 17:28:37,443] [INFO] [handle_request.py-17 line] ：请求头:{'Accept': 'application/json, text/plain, */*', 'Accept-Language': 'zh-CN,zh;q=0.9', 'Cache-Control': 'no-cache', 'Connection': 'keep-alive', 'Offset': '0', 'Origin': 'http://dev-gea-gateway.xd.local', 'Pragma': 'no-cache', 'Referer': 'http://me-test-admin-dev.xd.local/', 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36', 'language': 'zh_CN', 'way': 'WEB', 'Authorization': '8ZA6WzIFDQm0AtKYKdykzdLHZnch0agzICsJd3YqZ2LFcIr3fXrW3vTGnROclTSFZqCKMjkQGaZt4mi1FKkuKILwp8DJIHO0ZdWay3YTzWmeTYifXswKc0dm2WYr82hM'}[0m
+[32m[2025-09-25 17:28:37,458] [INFO] [handle_request.py-23 line] ：响应数据为：{'code': '500', 'message': "系统异常：Required List parameter 'ids' is not present", 'timestamp': '1758792514509', 'data': None}[0m

@@ -1,0 +1,19 @@
+- module: 治理委员会
+  test_name: 添加委员-成功
+  skip:
+  id: 2
+  method: POST
+  url: /admin/group/committee/member/add
+  request_data:
+    address:
+    fromProject:
+    remark:
+    sort:
+    termId:
+    type:
+    uid:
+  replace :
+  extract_data:
+  expect :
+    message : TERM_NOT_FINISHED_EXIST
+  platform :

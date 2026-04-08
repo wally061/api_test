@@ -1,0 +1,22 @@
+- module: 治理委员会
+  test_name: 修改竞选-修改成功
+  skip:
+  id: 4
+  method: POST
+  url: /admin/group/committee/election/term/open
+  request_data:
+    ans: 0.01
+    enrollEndTime: "2025-09-22T09:00:00Z"
+    enrollStartTime: "2025-09-22T08:00:00Z"
+    groupOrganizationRoles: ["GUEST","STAND_USER"]
+    invitationQuantity: 0
+    starLevel: 0
+    voteEndTime: "2025-09-22T10:00:00Z"
+    voteStartTime: "2025-09-22T09:00:00Z"
+    voteAddress: gea1f8xqt9ylg0s3y2m88jpd8qvrd9zwtju3cny3qn
+    id : 888829675938709504
+  replace :
+  extract_data:
+  expect :
+    message : TERM_NOT_FINISHED_EXIST
+  platform :

@@ -1,0 +1,16 @@
+- module: 治理委员会
+  test_name: 竞选列表查询-届次号查询
+  skip:
+  id: 2
+  method: GET
+  url: /admin/group/committee/election/term/page
+  request_data:
+    orderByParams[0].order: DESC
+    orderByParams[0].orderField: create_chain_time
+    termNo: 202512
+    limit:  10
+  replace :
+  extract_data:
+  expect :
+    message : TERM_NOT_FINISHED_EXIST
+  platform :

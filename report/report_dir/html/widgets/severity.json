@@ -1,0 +1,31 @@
+[ {
+  "uid" : "b886054ce1d1724b",
+  "name" : "谷歌登录",
+  "time" : {
+    "start" : 1758792517444,
+    "stop" : 1758792517460,
+    "duration" : 16
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "84afcd66cd07bad8",
+  "name" : "添加竞选-添加成功",
+  "time" : {
+    "start" : 1767768267984,
+    "stop" : 1767768269225,
+    "duration" : 1241
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "346d4d77b9183dae",
+  "name" : "待审核活动查询",
+  "time" : {
+    "start" : 1758792517417,
+    "stop" : 1758792517440,
+    "duration" : 23
+  },
+  "status" : "passed",
+  "severity" : "normal"
+} ]

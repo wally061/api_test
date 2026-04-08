@@ -1,0 +1,15 @@
+- module: 治理委员会
+  test_name: 添加委员-成功
+  skip:
+  id: 2
+  method: POST
+  url: /admin/group/committee/member/remove
+  request_data:
+    termId:
+    userId:
+  replace :
+  extract_data:
+  expect :
+    message : TERM_NOT_FINISHED_EXIST
+  platform :
+

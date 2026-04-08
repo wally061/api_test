@@ -1,0 +1,10 @@
+"Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
+"passed","Thu Sep 25 17:28:37 CST 2025","Thu Sep 25 17:28:37 CST 2025","16","TestCases","test_administrator_query","TestAdministratorQuery","","","谷歌登录",""
+"passed","Thu Sep 25 17:28:37 CST 2025","Thu Sep 25 17:28:37 CST 2025","23","TestCases","test_administrator_query","TestAdministratorQuery","","","待审核活动查询",""
+"passed","Wed Jan 07 14:44:27 CST 2026","Wed Jan 07 14:44:29 CST 2026","1241","TestCases","test_administrator_query","TestAdministratorQuery","","","添加竞选-添加成功","
+        管理员查询测试用例
+
+        Args:
+            logins_token: 登录令牌元组，第一个元素为admin令牌，第二个元素为app令牌
+            datas: 测试数据，包含请求方法、URL、请求数据等信息
+        "

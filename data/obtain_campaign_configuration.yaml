@@ -1,0 +1,13 @@
+- module: 治理委员会
+  test_name: 获取竞选配置
+  skip:
+  id: 3
+  method: GET
+  url: /admin/group/committee/election/term/getConfig
+  request_data:
+    termId: 888829675938709504
+  replace :
+  extract_data:
+  expect :
+    message : TERM_NOT_FINISHED_EXIST
+  platform :

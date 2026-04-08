@@ -1,0 +1,48 @@
+{
+  "uid" : "83edc06c07f9ae9e47eb6dd1b683e4e2",
+  "name" : "packages",
+  "children" : [ {
+    "name" : "TestCases.test_administrator_query",
+    "children" : [ {
+      "name" : "待审核活动查询",
+      "uid" : "346d4d77b9183dae",
+      "parentUid" : "c4e62243dd2cc19f7c08e0035a7ea73b",
+      "status" : "passed",
+      "time" : {
+        "start" : 1758792517417,
+        "stop" : 1758792517440,
+        "duration" : 23
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ "{'module': '活动管理', 'skip': None, 'test_name': '待审核活动查询', 'id': 1, 'method': 'POST', 'url': '/admin/group/committee/election/term/open', 'request_data': {'ans': 0.01, 'enrollEndTime': '2025-09-22T09:00:00Z', 'enrollStartTime': '2025-09-22T08:00:00Z', 'groupOrganizationRoles': ['GUEST', 'STAND_USER'], 'invitationQuantity': 0, 'starLevel': 0, 'voteEndTime': '2025-09-22T10:00:00Z', 'voteStartTime': '2025-09-22T09:00:00Z', 'voteAddress': 'gea1f8xqt9ylg0s3y2m88jpd8qvrd9zwtju3cny3qn', 'wave': 22, 'year': 2025}, 'extract_data': None}" ]
+    }, {
+      "name" : "谷歌登录",
+      "uid" : "b886054ce1d1724b",
+      "parentUid" : "c4e62243dd2cc19f7c08e0035a7ea73b",
+      "status" : "passed",
+      "time" : {
+        "start" : 1758792517444,
+        "stop" : 1758792517460,
+        "duration" : 16
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ "{'module': 2, 'skip': None, 'id': 2, 'test_name': '谷歌登录', 'method': 'post', 'url': '/admin/sys/platform/announcement/updateStatus', 'request_data': {'ids': ['#ids#'], 'status': True}, 'replace': 'id', 'extract_data': None}" ]
+    }, {
+      "name" : "添加竞选-添加成功",
+      "uid" : "84afcd66cd07bad8",
+      "parentUid" : "c4e62243dd2cc19f7c08e0035a7ea73b",
+      "status" : "passed",
+      "time" : {
+        "start" : 1767768267984,
+        "stop" : 1767768269225,
+        "duration" : 1241
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ "{'module': '治理委员会', 'test_name': '添加竞选-添加成功', 'skip': None, 'id': 1, 'method': 'POST', 'url': '/admin/group/committee/election/term/open', 'request_data': {'ans': 0.01, 'enrollEndTime': '2026-01-08T09:00:00Z', 'enrollStartTime': '2026-01-07T17:00:00Z', 'groupOrganizationRoles': ['GUEST', 'MEMBER'], 'invitationQuantity': 0, 'starLevel': 0, 'voteEndTime': '2026-01-10T10:00:00Z', 'voteStartTime': '2026-01-09T09:00:00Z', 'region': 'AND', 'voteAddress': 'gea1zhkajg6ps8lnc0lv422fyvsjvqkg4tvykjcu9q', 'wave': 1, 'year': 2026}, 'replace': None, 'extract_data': None, 'expect': {'message': 'OK'}, 'platform': 'admin'}" ]
+    } ],
+    "uid" : "TestCases.test_administrator_query"
+  } ]
+}

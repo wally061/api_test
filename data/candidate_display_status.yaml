@@ -1,0 +1,15 @@
+- module: 治理委员会
+  test_name: 修改候选人显示状态-可见
+  skip:
+  id: 2
+  method: POST
+  url: /admin/group/committee/election/candidate/enabled
+  request_data:
+    candidateId: true
+    #true可用, false不可用
+    enabled: create_chain_time
+  replace :
+  extract_data:
+  expect :
+    message : TERM_NOT_FINISHED_EXIST
+  platform :
